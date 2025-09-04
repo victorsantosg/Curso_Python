@@ -1,0 +1,7 @@
+n=input('Digite um valor: ')
+print('O valor digitado é um número? ',n.isalpha())
+print('O valor digitado é uma letra? ',n.isalpha())
+print('Tem espaços entre o valor digitado? ',n.isspace())
+print('O valor digitado está em minusculo? ',n.islower())
+print('O valor digitado está em maiusculo? ',n.isupper())
+print('O valor digitado é alpha numerico? ',n.isalnum())
