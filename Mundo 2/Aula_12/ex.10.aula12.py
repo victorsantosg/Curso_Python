@@ -8,7 +8,7 @@ sleep(2)
 print('Escolha sua jogada: ')
 jogador = int(input('1 - Pedra \n2 - Papel \n3 - Tesoura \nJogada: '))
 print('Pedra, Papel, Tesoouraaa...')
-sleep(2)
+sleep(1)
 
 computador = random.randint(1, 3)
 
@@ -45,7 +45,11 @@ def jogar_jokenpo():
             continue
 
         escolha_computador = random.choice(opcoes)
-
+        print('JO')
+        sleep(1)
+        print('KEN')
+        sleep(1)
+        print('PO!!!')
         print(f"\nVocê escolheu: {escolha_jogador}")
         print(f"Computador escolheu: {escolha_computador}")
 

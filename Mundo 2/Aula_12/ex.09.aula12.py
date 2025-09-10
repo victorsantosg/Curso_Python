@@ -7,7 +7,7 @@
 
 preço_pro = float(input('Qual o preço do produto? R$'))
 print('Escolha a opção de pagamento:')
-cond_pag = int(input('1 - Dinhero/cheque à vista. \n2 - A vista no cartão. \n3 - 2x no cartão. \n4 - 3x ou mais no cartão. \nOpção escolhida: '))
+cond_pag = int(input('[1] - Dinhero/cheque à vista. \n[2] - A vista no cartão. \n[3] - 2x no cartão. \n[4] - 3x ou mais no cartão. \nOpção escolhida: '))
 
 opção_1 = preço_pro - (preço_pro * 10) / 100
 opção_2 = preço_pro - (preço_pro * 5) / 100
@@ -19,7 +19,15 @@ if cond_pag == 1:
 elif cond_pag == 2:
     print('Valor do produto: R${:.2f}. Valor do pagamento a vista no cartão com desconto de 5%: R${:.2f}'.format(preço_pro,opção_2))
 elif cond_pag == 3:
-    print('Valor do produto: R${:.2f}. Valor do pagamento em até duas vezes no cartão: R${:.2f}'.format(preço_pro,opção_3))
+        parcelas = opção_3 / 2
+        print('Valor do produto: R${:.2f}. Valor do pagamento em 2x no cartão: R${:.2f}, com parcelas de R${:.2f}'.format(preço_pro,opção_3, parcelas))
+
 elif cond_pag == 4:
-    print('Valor do produto: R${:.2f}. Valor do pagamento em 3x ou mais no cartão com juros de 20%: R${:.2f}'.format(preço_pro,opção_4))
+    pag_4 = int(input('Em quantas vezes? '))
+    if pag_4 == 3:
+        parcelas = opção_4 / 3
+        print('Valor do produto: R${:.2f}. Valor do pagamento em 3x no cartão com juros de 20%: R${:.2f}, com parcelas de R${:.2f}'.format(preço_pro,opção_4, parcelas))
+    elif pag_4 == 4:
+        parcelas = opção_4 / 4
+        print('Valor do produto: R${:.2f}. Valor do pagamento em 3x no cartão com juros de 20%: R${:.2f}, com parcelas de R${:.2f}'.format(preço_pro,opção_4, parcelas))
 else: print('Opção inválida!!')
